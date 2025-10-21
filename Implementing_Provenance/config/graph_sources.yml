@@ -1,0 +1,5 @@
+graphs:
+  first_batch:  "http://flow.org/graphs/first_batch"
+  second_batch: "http://flow.org/graphs/second_batch"
+  third_batch:  "http://flow.org/graphs/third_batch"
+  fourth_batch: "http://flow.org/graphs/fourth_batch"

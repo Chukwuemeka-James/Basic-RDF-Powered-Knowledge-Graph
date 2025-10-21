@@ -1,0 +1,928 @@
+@prefix ex: <http://flow.org/research#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://flow.org/graphs/first_batch#entity> a prov:Entity ;
+    prov:generatedAtTime "2025-10-15T19:47:37.431799"^^xsd:dateTime ;
+    prov:wasAttributedTo ex:FlowRDFGenerator ;
+    prov:wasGeneratedBy <http://flow.org/graphs/first_batch#activity> .
+
+ex:video_039b2ff07d3646eebf316460071219fe a ex:Video ;
+    ex:hasDescription """What is programming?
+A few programming terms.
+What is an IDE?"""^^xsd:string ;
+    ex:hasDuration 394000 ;
+    ex:hasTitle "02 - What is programming?"^^xsd:string ;
+    ex:publishTimestamp "2019-05-05T22:23:57+00:00"^^xsd:dateTime .
+
+ex:video_09fc708ccbd006cfe860a205c82ac039 a ex:Video ;
+    ex:hasDescription """You've written your Python code and you installed Docker, now what? This video explains the process of Dockerizing your Python code (application). This includes defining your Dockerfile, building an image and running a container. Python code for non-local means denoising has been used as an example. 
+Link to NLM from scikit-image documentation: https://scikit-image.org/docs/dev/auto_examples/filters/plot_nonlocal_means.html
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1120000 ;
+    ex:hasTitle "82 - Dockerizing your python application"^^xsd:string ;
+    ex:publishTimestamp "2019-12-18T19:22:25+00:00"^^xsd:dateTime .
+
+ex:video_0a09ee8c7bdfa634def90149bc485759 a ex:Video ;
+    ex:hasDescription """In microscopy, it is quite common to segment ridge like structures especially for researchers working with neurons or vessels. Scikit-image made it easy to detect these ridge-like structures using various filters available in their filters library. This tutorial explains the process of using these filters in Python.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 325000 ;
+    ex:hasTitle "104 - Ridge Filters to detect tube like structures in images"^^xsd:string ;
+    ex:publishTimestamp "2020-03-16T07:00:02+00:00"^^xsd:dateTime .
+
+ex:video_0a9d3e8ebf73f733a096aa965237063a a ex:Video ;
+    ex:hasDuration 18000 ;
+    ex:hasTitle "Swiss alps"^^xsd:string .
+
+ex:video_0dc12102337d4b75158ea4c3d1d2d830 a ex:Video ;
+    ex:hasDescription """The term 'domain adaptation' can be interpreted many ways. In this video tutorial, the term refers to encoding an image into a different image. Autoencoders can be tricked by training on one set of images to decode a different set of images. For example, with enough training data and long enough training time, it is possible to artificially generate electron microscopy images using light microscopy input images.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1011000 ;
+    ex:hasTitle "89 - Applications of Autoencoders - Domain Adaptation"^^xsd:string ;
+    ex:publishTimestamp "2020-01-22T11:00:06+00:00"^^xsd:dateTime .
+
+ex:video_0ee3cec1c024636d825c7a88a3b8a824 a ex:Video ;
+    ex:hasDescription """Denoising is the first step any image processing engineer working with MRI images performs. While deep learning approaches for denoising sound promising, it still remains an actively researched application (for MRI images). Until someone publishes a deep learning trained model that works on all MRI images we have resort to traditional methods for denoising. In fact, traditional methods may turn out to be far more efficient and accurate compared to deep learning. This tutorial covers a few ways to denoise MRI images using heavily researched and validated approaches such as Gaussian smoothing, bilateral filtering, anisotropic diffusion, non-local means, and Block-matching and 3D filtering (BM3D) algorithms. 
+
+Please find the code and test images on my Github page: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 2602000 ;
+    ex:hasTitle "94 - Denoising MRI images (also CT & microscopy images)"^^xsd:string ;
+    ex:publishTimestamp "2020-02-03T11:00:11+00:00"^^xsd:dateTime .
+
+ex:video_1156d04e1e0e450a05a20e802d4fc74d a ex:Video ;
+    ex:hasDescription """In the previous 4 videos of this playlist we learnt about U-Net and how to define it in Python. In this video we'll go through the data set and understand the images that need to be segmented. The data set can be downloaded from here: https://www.kaggle.com/c/data-science-bowl-2018/data
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1740000 ;
+    ex:hasTitle "77 - Image Segmentation using U-Net - Part 5 (Understanding the data)"^^xsd:string ;
+    ex:publishTimestamp "2019-12-11T13:00:19+00:00"^^xsd:dateTime .
+
+ex:video_142a695eec114697474c53090a5d2a22 a ex:Video ;
+    ex:hasDescription """This video walks you through the process of verifying Docker installation on your Windows 10 system and running your first hello world Docker container. It also introduces you to a few common Docker commands to view a list of Docker Images / Containers on your system and remove (delete) selected ones. 
+
+Relevant URL links:
+Download Docker Desktop: https://www.docker.com/products/docker-desktop
+Docker repository of images: https://hub.docker.com/
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 902000 ;
+    ex:hasTitle "81 - Testing Docker on Windows and introduction to basic commands"^^xsd:string ;
+    ex:publishTimestamp "2019-12-17T13:00:04+00:00"^^xsd:dateTime .
+
+ex:video_151ae2432386eb777624f4724fae31ed a ex:Video ;
+    ex:hasDescription """Histogram based image segmentation is not possible in many cases. This tutorial explains the use of Random Walker segmentation in Python using a noisy backscattered electron (BSE) image collected from an alloy.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1618000 ;
+    ex:hasTitle "24 - Random Walker segmentation in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-17T22:10:26+00:00"^^xsd:dateTime .
+
+ex:video_183895c6cc329ba2314ff45d59554306 a ex:Video ;
+    ex:hasDescription """There are many machine learning classifiers that have been developed over years for various purposes. While deep learning is slowly replacing these traditional classifiers, Random Forest still beats deep learning for applications with limited training data. Microscope image segmentation is one such application where users often work with limited training data. This tutorial provides a quick introduction to Random Forest - no coding!
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1306000 ;
+    ex:hasTitle "59 - What is Random Forest classifier?"^^xsd:string ;
+    ex:publishTimestamp "2019-10-15T22:11:38+00:00"^^xsd:dateTime .
+
+ex:video_19c55d379dcd9971a32ec26f74c19d04 a ex:Video ;
+    ex:hasDescription "This is a continuation of previous video and introduces logical operators. You will also learn to code your first program using E = mC**2 and F = ma formule. In addition, you will learn how to take input via keyboard (provided by the user) which involves converting data type from string to an integer."^^xsd:string ;
+    ex:hasDuration 1214000 ;
+    ex:hasTitle "07 - Python basics - logical operators and basic math"^^xsd:string ;
+    ex:publishTimestamp "2019-05-06T23:37:05+00:00"^^xsd:dateTime .
+
+ex:video_1b9f4cc022eed2976ba6a0df795f0122 a ex:Video ;
+    ex:hasDescription """Linear regression is a type of predictive analysis that is used in many fields including sciences, engineering and forecasting. This video explains linear regression and introduces relevant terminology such as least squares, cost function, and gradient descent.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1016000 ;
+    ex:hasTitle "44 - What is linear regression?"^^xsd:string ;
+    ex:publishTimestamp "2019-09-13T22:47:39+00:00"^^xsd:dateTime .
+
+ex:video_1e507fd9a699d1741100ffc69f604475 a ex:Video ;
+    ex:hasDescription """This video tutorial provides a quick overview of deep learning and neural networks. It also provides brief explanation to various terms used in deep learning such as Convolution, Max pooling, batch normalization, dropout, flatten, activation, optimizer, and loss function.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 2028000 ;
+    ex:hasTitle "70 - An overview of deep learning and neural networks"^^xsd:string ;
+    ex:publishTimestamp "2019-11-18T13:00:03+00:00"^^xsd:dateTime .
+
+ex:video_20ba1b413de9e3adc118ded705ee3a82 a ex:Video ;
+    ex:hasDescription """Unsharp mask, despite its name, is the most common image sharpening tool.  It is available in nearly every image processing software, from imageJ to Photoshop. This tutorial explains the workings of unsharp mask and demonstrates its use in Python. 
+
+Git hub link for code: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 588000 ;
+    ex:hasTitle "102 - What is unsharp mask?"^^xsd:string ;
+    ex:publishTimestamp "2020-03-11T09:00:08+00:00"^^xsd:dateTime .
+
+ex:video_23c492a7ef5c8ba849d1413ad42996a4 a ex:Video ;
+    ex:hasDescription """A high level explanation of machine learning - for absolute beginners.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1281000 ;
+    ex:hasTitle "43 - What is machine learning anyway?"^^xsd:string ;
+    ex:publishTimestamp "2019-07-09T22:11:15+00:00"^^xsd:dateTime .
+
+ex:video_23c8b08eb819cb4632b9728c65606d10 a ex:Video ;
+    ex:hasDescription """This tutorial explains the basic data manipulation tasks using Pandas library in Python. These tasks include editing rows and columns.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 905000 ;
+    ex:hasTitle "37 - Introduction to Pandas - Data Manipulation"^^xsd:string ;
+    ex:publishTimestamp "2019-06-25T23:02:58+00:00"^^xsd:dateTime .
+
+ex:video_26dc8b49c3b5f2117f2924f01f23db8b a ex:Video ;
+    ex:hasDescription """Noise is an unfortunate result of data acquisition and it comes in many forms and from many sources. For scientific images (e.g. microscope, MRI, and EBSD),Gaussian noise arises from electronic components including detectors and sensors. In addition, salt & pepper noise may also show up from analog to digital conversion errors. Therefore, image denoising is one of the primary preprocessing operations that a researcher performs before proceeding with extracting information out of these images.
+
+This tutorial explains Gaussian denoising filter and walks you through the process of writing a couple of lines of code in Python to implement the filter.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 927000 ;
+    ex:hasTitle "96 - What is Gaussian Denoising Filter?"^^xsd:string ;
+    ex:publishTimestamp "2020-02-21T16:58:14+00:00"^^xsd:dateTime .
+
+ex:video_2e49650daf83317c48dc3e15b7234943 a ex:Video ;
+    ex:hasDescription """Pillow (PIL) is an image manipulation and processing library in Python. This video covers the basics of pillow library using a few examples for image resizing, cropping, and applying them to multiple images.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1871000 ;
+    ex:hasTitle "18 - Image processing using pillow in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-09T18:17:13+00:00"^^xsd:dateTime .
+
+ex:video_3070baba4b440a14e21b5b5163950eb2 a ex:Video ;
+    ex:hasDescription """Noise is an unfortunate result of data acquisition and it comes in many forms and from many sources. For scientific images (e.g. microscope, MRI, and EBSD),Gaussian noise arises from electronic components including detectors and sensors. In addition, salt & pepper noise may also show up from analog to digital conversion errors. Therefore, image denoising is one of the primary preprocessing operations that a researcher performs before proceeding with extracting information out of these images.
+
+This tutorial explains the total variation denoising filter and its use in Python.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 634000 ;
+    ex:hasTitle "100 - What is total variation (TV) denoising filter?"^^xsd:string ;
+    ex:publishTimestamp "2020-03-02T10:00:05+00:00"^^xsd:dateTime .
+
+ex:video_30723e4ee288572ace635f2f2a29996e a ex:Video ;
+    ex:hasDescription """This is part 3 of the 5 part series of videos on image segmentation using traditional machine learning. 
+
+Not all features used for machine learning contribute equally towards building the model. The feature importance depends on the type of image and regions of interest for segmentation. This video explains the process of reporting feature rankings during Random Forest training process. 
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists
+
+Dataset for semantic segmentation can be downloaded from here: https://drive.google.com/file/d/1HWtBaSa-LTyAMgf2uaz1T9o1sTWDBajU/view"""^^xsd:string ;
+    ex:hasDuration 452000 ;
+    ex:hasTitle "65 - Image Segmentation using traditional machine learning - Part3 Feature Ranking"^^xsd:string ;
+    ex:publishTimestamp "2019-10-23T11:57:13+00:00"^^xsd:dateTime .
+
+ex:video_31499d5f4d1b52895985aad2f9627a59 a ex:Video ;
+    ex:hasDescription """This tutorial explains the process of cell nuclei segmentation followed by counting and sizing the nuclei. The results are exported into a csv file for further analysis. The tutorial is a follow up to the previous 3 videos in this playlist where grain segmentation was performed using traditional and watershed segmentation, respectively. The video is dedicated to all biologists who are wasting their valuable research time in doing these task manually!
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 924000 ;
+    ex:hasTitle "35 - Cell Nuclei analysis in Python using watershed segmentation"^^xsd:string ;
+    ex:publishTimestamp "2019-06-06T22:34:31+00:00"^^xsd:dateTime .
+
+ex:video_3198e61b1fda2063e5422e1d2df85967 a ex:Video ;
+    ex:hasDescription "Images are multi-dimensional numpy arrays. This video introduces you to numpy arrays, including opening an image and looking at the array values associated with that image."^^xsd:string ;
+    ex:hasDuration 2487000 ;
+    ex:hasTitle "11 - numpy arrays"^^xsd:string ;
+    ex:publishTimestamp "2019-05-07T02:00:45+00:00"^^xsd:dateTime .
+
+ex:video_33ad9f8bbf6c61f79f8663658c964ec0 a ex:Video ;
+    ex:hasDescription """Noise is an unfortunate result of data acquisition and it comes in many forms and from many sources. For scientific images (e.g. microscope, MRI, and EBSD),Gaussian noise arises from electronic components including detectors and sensors. In addition, salt & pepper noise may also show up from analog to digital conversion errors. Therefore, image denoising is one of the primary preprocessing operations that a researcher performs before proceeding with extracting information out of these images.
+
+This tutorial explains one of the latest traditional denoising algorithms, block matching and 3D filtering (BM3D). The implementation is based on the recent (2019) publication by Ymir Mäkinen et. al.: http://www.cs.tut.fi/~foi/papers/ICIP2019_Ymir.pdf
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 659000 ;
+    ex:hasTitle "101 - What is block matching and 3D filtering (BM3D)?"^^xsd:string ;
+    ex:publishTimestamp "2020-03-04T10:00:01+00:00"^^xsd:dateTime .
+
+ex:video_33aec599022c3dc34bb543a10f0e2e1f a ex:Video ;
+    ex:hasDescription "A function in Python enables modularity and makes blocks of your code reusable. print() is a built in function that gets used quite often. As a coder, you can build your own functions in Python. This video introduces you to functions and explains its use with basic image processing examples."^^xsd:string ;
+    ex:hasDuration 1298000 ;
+    ex:hasTitle "14 - Python Functions"^^xsd:string ;
+    ex:publishTimestamp "2019-05-07T16:06:54+00:00"^^xsd:dateTime .
+
+ex:video_34b5f963081a57e7ba004bcc14695192 a ex:Video ;
+    ex:hasDescription """Noise is an unfortunate result of data acquisition and it comes in many forms and from many sources. For scientific images (e.g. microscope, MRI, and EBSD),Gaussian noise arises from electronic components including detectors and sensors. In addition, salt & pepper noise may also show up from analog to digital conversion errors. Therefore, image denoising is one of the primary preprocessing operations that a researcher performs before proceeding with extracting information out of these images.
+
+This tutorial explains the non-local means (NLM) filter and its use in Python. NLM filter is especially recommended to denoise CT, uCT, and MRI images.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 628000 ;
+    ex:hasTitle "99 - What is Non-local means (NLM) denoising filter?"^^xsd:string ;
+    ex:publishTimestamp "2020-02-28T10:00:14+00:00"^^xsd:dateTime .
+
+ex:video_355ad773b60b8ce2c7663a40ed9ec556 a ex:Video ;
+    ex:hasDescription """Keypoints are points of interest in an image that can be used to compare images and perform tasks such as image alignment and registration. These points can be automatically detected (defined) by the system using algorithms such as SIFT, SURF, and ORB. Some of these algorithms can also define the descriptors to make key points really useful for image processing tasks. This tutorial introduces a few key point detectors and descriptors.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1826000 ;
+    ex:hasTitle "29 - Key points, detectors and descriptors in openCV"^^xsd:string ;
+    ex:publishTimestamp "2019-05-25T16:08:40+00:00"^^xsd:dateTime .
+
+ex:video_356a7ed70fac5e4e0101ac91832aaba6 a ex:Video ;
+    ex:hasDescription """This video provides an overview of the tasks required for image segmentation using traditional machine learning approach. The follow up series of videos (total 5) will go through each step in detail including, feature extraction, Random Forest training and validation, feature ranking, saving model and segmenting multiple images in a folder.
+
+Dataset for semantic segmentation can be downloaded from here: https://drive.google.com/file/d/1HWtBaSa-LTyAMgf2uaz1T9o1sTWDBajU/view"""^^xsd:string ;
+    ex:hasDuration 390000 ;
+    ex:hasTitle "62 - Image Segmentation using traditional machine learning - The plan"^^xsd:string ;
+    ex:publishTimestamp "2019-10-20T03:24:21+00:00"^^xsd:dateTime .
+
+ex:video_39f942748398e5bc4f1c1bb12f7743d6 a ex:Video ;
+    ex:hasDescription "If you are a student or researcher in any field, you'll eventually run into the need to learn to code. Programming will make you self sufficient, it will teach you how to think, it improves your collaborative skills and it can take your career to new heights. If you want to stay ahead of your peers and relevant in your field, overcome your fears and start coding!"^^xsd:string ;
+    ex:hasDuration 281000 ;
+    ex:hasTitle "01 - Why do you need to learn programming?"^^xsd:string ;
+    ex:publishTimestamp "2019-05-05T22:09:40+00:00"^^xsd:dateTime .
+
+ex:video_3c79f8ea2450986cfd98600568586de8 a ex:Video ;
+    ex:hasDescription """The accuracy of deep learning depends on many factors including the amount of training data and training time (# of epochs). Unfortunately, for many microscopy (and other) applications we do not have the luxury of large amount of labeled training data. Certain tricks can be applied to augment training data but it still isn't enough. Transfer learning can help partially address this situation. Transfer learning allows for adapting networks and models trained for certain specific applications to other applications. For example, feature extraction portion of a network that's designed to discriminate cats and dogs can be used towards discriminating healthy vs malarial cells. 
+
+This tutorial provides an introduction to transfer learning.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1250000 ;
+    ex:hasTitle "91 - Introduction to transfer learning"^^xsd:string ;
+    ex:publishTimestamp "2020-01-27T11:00:04+00:00"^^xsd:dateTime .
+
+ex:video_3d8d3498ac5b056b34247c526c7d595b a ex:Video ;
+    ex:hasDescription """Feature engineering is an essential part of traditional machine learning. Selecting appropriate features not only speeds up the analysis time but also helps improve your analysis accuracy. This tutorial explains features from an image processing perspective.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 595000 ;
+    ex:hasTitle "56 - What are features in machine learning?"^^xsd:string ;
+    ex:publishTimestamp "2019-10-10T22:07:31+00:00"^^xsd:dateTime .
+
+ex:video_3f36035fae5c83c2ba7722b5662f9dc2 a ex:Video ;
+    ex:hasDescription "Many people seem to think that deep learning is going to magically solve their image processing other data analysis challenges. This is not true, especially if you do not have the right labeled data. For example, you cannot create a usable deep learning model for image denoising unless you have 100s (1000s?) of noisy and corresponding clean images. You may get better results by using traditional filters such as non-local means or anisotropic diffusion or plain old gaussian filters. This video elaborates this topic using a few image processing examples."^^xsd:string ;
+    ex:hasDuration 1259000 ;
+    ex:hasTitle "93 - Do not waste your time with deep learning (updated)"^^xsd:string ;
+    ex:publishTimestamp "2020-01-31T21:22:11+00:00"^^xsd:dateTime .
+
+ex:video_413942c20d2756471730c4627ce725cc a ex:Video ;
+    ex:hasDescription """There are many reasons for instrument manufacturers to invent proprietary file formats for their microscope images. The primary reason is to pack relevant information into their images so you can readily work with them in their respective software packages. 
+
+This makes it difficult, sometimes near impossible, to handle these images outside of their respective software packages. Luckily, a few of these manufacturers share libraries to handle images in other software platforms.  Also, a few good Samaritans develop libraries by working closely with the instrument manufacturers. 
+
+This tutorial explains the process of opening such proprietary files in Python, by using .czi file as an example.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 897000 ;
+    ex:hasTitle "55 - How to read proprietary microscope images into Python"^^xsd:string ;
+    ex:publishTimestamp "2019-10-08T23:18:44+00:00"^^xsd:dateTime .
+
+ex:video_430b18a7ad2b9a12d8134c5bef9ce853 a ex:Video ;
+    ex:hasDescription """Most digital image processing tasks involve the convolution of a kernel with the image. This tutorial explains the basics of the convolution operation by using a couple of kernels as example. It also explains the implementation of colvolution in Python using 3 different approaches, opencv, scipy.signal and scipy.ndimage, respectively.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1457000 ;
+    ex:hasTitle "95 - What is digital image filtering and image convolution?"^^xsd:string ;
+    ex:publishTimestamp "2020-02-20T08:00:01+00:00"^^xsd:dateTime .
+
+ex:video_4578f7eada758296f36b17fc1fe89208 a ex:Video ;
+    ex:hasDescription """It becomes necessary to cleanup 'noise' after image thresholding. This tutorial explains the use of morphological operators like erosion, dilation and opening to cleanup post-thresholding noise.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1231000 ;
+    ex:hasTitle "28 - Thresholding and morphological operations using openCV in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-22T00:32:41+00:00"^^xsd:dateTime .
+
+ex:video_495008cb4b35bb28c2ecf8997bb53ea9 a ex:Video ;
+    ex:hasDescription """This part 4 video of the 6 part series explains the process of fitting a model and other useful actions as part of U-Net model training process. Since deep learning training can take hours or even days, it is necessary to define relevant checkpoints to save work in the event something happens during training. Also, it is important to define early stopping if the model accuracy doesn't improve much after each epoch. This video tutorial explains the process of defining these parameters in Python (using Keras API).
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 838000 ;
+    ex:hasTitle "76 - Image Segmentation using U-Net - Part 4 (Model fitting, checkpoints, and callbacks)"^^xsd:string ;
+    ex:publishTimestamp "2019-12-09T17:00:01+00:00"^^xsd:dateTime .
+
+ex:video_49cd69056f8ce6c44295b484ea971e54 a ex:Video ;
+    ex:hasDescription """This video goes through the process of classifying malarial cells into parasitized and healthy cells using convolutional neural networks (CNN) in Python. The dataset can be downloaded directly from the national library of medicine website - https://lhncbc.nlm.nih.gov/publication/pub9932.
+
+OR 
+from here:
+https://www.kaggle.com/datasets/iarunava/cell-images-for-detecting-malaria
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 2950000 ;
+    ex:hasTitle "71 - Malarial cell classification using CNN"^^xsd:string ;
+    ex:publishTimestamp "2019-11-20T13:00:04+00:00"^^xsd:dateTime .
+
+ex:video_4aea7fd2af7ad5841c7d97fa3e75f1ed a ex:Video ;
+    ex:hasDescription """This tutorial explains data grouping using Pandas library in Python. Grouping can help with better understanding the information contained within the data. For example, if you have bi-modal distribution of cells or grains, grouping them as small & large enables you to better understand the morphology information for each cell/grain type.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 731000 ;
+    ex:hasTitle "39 - Introduction to Pandas -  Grouping Data"^^xsd:string ;
+    ex:publishTimestamp "2019-06-26T22:35:54+00:00"^^xsd:dateTime .
+
+ex:video_53723cc8acbf61f97dd8cff08554a242 a ex:Video ;
+    ex:hasDescription """Features describe the data you're trying to model. For image processing and machine vision, features can be defined and extracted via digital image filters. This tutorial explains the process of generating features in Python for machine learning purposes.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1063000 ;
+    ex:hasTitle "57 - How to generate features in Python for machine learning?"^^xsd:string ;
+    ex:publishTimestamp "2019-10-11T20:25:26+00:00"^^xsd:dateTime .
+
+ex:video_54719834998a3a1116475378c29d0ef0 a ex:Video ;
+    ex:hasDescription """This tutorial explains data sorting tasks using Pandas library in Python. Sorting and filtering can help you understand and interpret data in a meaningful way.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1274000 ;
+    ex:hasTitle "38 - Introduction to Pandas - Data Sorting"^^xsd:string ;
+    ex:publishTimestamp "2019-06-26T22:30:35+00:00"^^xsd:dateTime .
+
+ex:video_548ee38050ce7a02005178f90f2cbbc5 a ex:Video ;
+    ex:hasDescription """Plotting is the best way to communicate information contained in images and other forms of data. Pandas is an excellent library in Python for data analysis and it also contains a few plotting tools (powered by Matplotlib). This tutorial covers the core plotting tools in Pandas library.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1663000 ;
+    ex:hasTitle "41 - Introduction to Pandas  - Plotting"^^xsd:string ;
+    ex:publishTimestamp "2019-07-01T16:04:29+00:00"^^xsd:dateTime .
+
+ex:video_58fba1117ddbf7bd20243691b4b19ccc a ex:Video ;
+    ex:hasDescription """openCV is a library of programming functions mainly aimed at computer vision but also very helpful for processing microscope images. This tutorial explains a few basic operations in openCV to read & resize images and to split & merge channels.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1210000 ;
+    ex:hasTitle "25 - Reading Images, Splitting Channels, Resizing using openCV in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-20T21:47:26+00:00"^^xsd:dateTime .
+
+ex:video_5908236f6f833023c8e8e4d04427d080 a ex:Video ;
+    ex:hasDescription "If you are an absolute beginner programmer then you may need a bit of introduction to Python. The video also introduces a few Python terms like integrated development environment (IDE)."^^xsd:string ;
+    ex:hasDuration 519000 ;
+    ex:hasTitle "05 - What is Python?"^^xsd:string ;
+    ex:publishTimestamp "2019-05-06T23:14:26+00:00"^^xsd:dateTime .
+
+ex:video_5970264e761c6dde91a0e04904471ff4 a ex:Video ;
+    ex:hasDescription """Unsupervised machine learning (e.g. k-means, GMM) can be used to segment data into various clusters. But how do you know the optimal number of clusters to divide your data? This video explains the use of AIC / BIC to identify the optimal number of parameters for unsupervised models.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 820000 ;
+    ex:hasTitle "53  - How to pick optimal number of parameters for your unsupervised machine learning model?"^^xsd:string ;
+    ex:publishTimestamp "2019-10-04T23:47:39+00:00"^^xsd:dateTime .
+
+ex:video_5b78f6f2c55cd2d53e7b76451b4b95f3 a ex:Video ;
+    ex:hasDescription """In the previous video I've explained the concept of linear regression where a single independent variable (X) was used to model the dependent variable (Y). In reality, multiple independent factors (variables) may influence the response. This tutorial explains the use of regression to model single independent variable using multiple dependent variables.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 798000 ;
+    ex:hasTitle "47 - Multiple Linear Regression with SciKit-Learn in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-09-24T20:53:10+00:00"^^xsd:dateTime .
+
+ex:video_5c4b64f997d6b02c50f2a7dac554e1b1 a ex:Video ;
+    ex:hasDescription "This video warns you about potential round-off errors in Python."^^xsd:string ;
+    ex:hasDuration 148000 ;
+    ex:hasTitle "08 - A warning about round off errors in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-06T23:37:41+00:00"^^xsd:dateTime .
+
+ex:video_5c994e5571dfd94fc536a3a96f18a796 a ex:Video ;
+    ex:hasDescription """Segmenting your images is an easy task if you can separate regions of interest using histogram (pixel values). But life is not that easy, most scientific images contain regions of interest that require additional information for segmentation. Gabor is a bandpass filter that can be used to extract texture, orientation and other relevant information from your images. This information can then be supplied to your favorite machine learning algorithm. This tutorial explains the basics of Gabor filter, including its implementation in Python.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1559000 ;
+    ex:hasTitle "58 - What are Gabor filters?"^^xsd:string ;
+    ex:publishTimestamp "2019-10-14T17:32:32+00:00"^^xsd:dateTime .
+
+ex:video_62c47e60084856be9b8b526441f973fb a ex:Video ;
+    ex:hasDescription "This video provides an overview of various development environments (IDE) and explains Anaconda Spyder interface. It also introduces a few core Python operators. You will also learn about different data types; int, float and str."^^xsd:string ;
+    ex:hasDuration 1145000 ;
+    ex:hasTitle "06 - Python basics - IDE & operators"^^xsd:string ;
+    ex:publishTimestamp "2019-05-06T23:28:29+00:00"^^xsd:dateTime .
+
+ex:video_645ea1c9ac96abaf46e201b42fb7366f a ex:Video ;
+    ex:hasDescription """This video provides a quick explanation of unsupervised and supervised machine learning learning approaches, respectively. As the name suggests, supervised requires information from the user in order to train the algorithm and unsupervised works directly with minimal input from the user.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 836000 ;
+    ex:hasTitle "54 - Unsupervised and supervised machine learning  - a reminder"^^xsd:string ;
+    ex:publishTimestamp "2019-10-07T20:07:25+00:00"^^xsd:dateTime .
+
+ex:video_67607ca918cbe1b12134376f373b3769 a ex:Video ;
+    ex:hasDescription """This is part 4 of the 5 part series of videos on image segmentation using traditional machine learning. This video explains the process of saving (Pickling) the trained model and using it to segment an image.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists
+
+Dataset for semantic segmentation can be downloaded from here: https://drive.google.com/file/d/1HWtBaSa-LTyAMgf2uaz1T9o1sTWDBajU/view"""^^xsd:string ;
+    ex:hasDuration 443000 ;
+    ex:hasTitle "66 - Image Segmentation using traditional machine learning - Part4 Pickling Model"^^xsd:string ;
+    ex:publishTimestamp "2019-10-23T12:02:00+00:00"^^xsd:dateTime .
+
+ex:video_6ad4fe009d242d7cbbf867d17191c306 a ex:Video ;
+    ex:hasDescription """Edge filters are often used in image processing to emphasize edges. There are many libraries in Python that offer a variety of edge filters. Most filters yield similar results and the choice of the filter depends on the application of interest. This video tutorial explains a few common edge filters including Roberts, Sobel, Prewitt, and Canny. 
+
+Code available here: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1373000 ;
+    ex:hasTitle "103 - Edge filters for image processing"^^xsd:string ;
+    ex:publishTimestamp "2020-03-13T09:00:09+00:00"^^xsd:dateTime .
+
+ex:video_6af1e865b22204a472d1db1227344d56 a ex:Video ;
+    ex:hasDescription """k-means is probably the simplest unsupervised machine learning algorithm that uses clustering techniques to sort data into various clusters (classes). This video tutorial explains the basics of k-means and walks you through the process of coding it in Python.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1015000 ;
+    ex:hasTitle "50 - What is k-means clustering and how to code it in Python?"^^xsd:string ;
+    ex:publishTimestamp "2019-09-26T19:27:53+00:00"^^xsd:dateTime .
+
+ex:video_6c2f966e2239b7886d8adbdf80bc2e66 a ex:Video ;
+    ex:hasDescription """Denoising or noise reduction in images is one of the many applications of autoencoders. This tutorial explains the process of building a denoising autoencoder in Python and testing it on images from the MNIST database.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1165000 ;
+    ex:hasTitle "86 - Applications of Autoencoders - Denoising using MNIST dataset"^^xsd:string ;
+    ex:publishTimestamp "2020-01-15T12:00:08+00:00"^^xsd:dateTime .
+
+ex:video_6fb49ccaace58eec821c5287ba875a76 a ex:Video ;
+    ex:hasDescription """The previous video in this playlist (labeled Part 1) explains U-Net architecture. This video tutorial explains the process of defining U-Net in Python using Keras API.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1155000 ;
+    ex:hasTitle "74 - Image Segmentation using U-Net - Part 2 (Defining U-Net in Python using Keras)"^^xsd:string ;
+    ex:publishTimestamp "2019-12-05T11:00:01+00:00"^^xsd:dateTime .
+
+ex:video_70e0a6e7cf2a94fc3d75492b22fdc7eb a ex:Video ;
+    ex:hasDescription "Functions allow us to modularize the code and make it reusable. But functions do not store any information, for example like variables do. This is solved by object oriented programming where it puts functions and variables together in a class. This video provides an introduction to classes in Python and uses cell positions and distance measurement as an example."^^xsd:string ;
+    ex:hasDuration 1376000 ;
+    ex:hasTitle "15 - Python Classes"^^xsd:string ;
+    ex:publishTimestamp "2019-05-07T16:16:13+00:00"^^xsd:dateTime .
+
+ex:video_739dbc69bd3e7a6b8687226624661d2f a ex:Video ;
+    ex:hasDescription """This is part 1 of the 5 part series tutorials that covers the topic of image segmentation using feature engineering and random forest classification. In this tutorial you'll learn how to extract features from your training images and organize the data in Pandas data frame to be ready for machine learning classification.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists
+
+Dataset for semantic segmentation can be downloaded from here: https://drive.google.com/file/d/1HWtBaSa-LTyAMgf2uaz1T9o1sTWDBajU/view"""^^xsd:string ;
+    ex:hasDuration 1372000 ;
+    ex:hasTitle "63 - Image Segmentation using traditional machine learning Part1 - FeatureExtraction"^^xsd:string ;
+    ex:publishTimestamp "2019-10-21T03:02:07+00:00"^^xsd:dateTime .
+
+ex:video_7652f0ed9e8503a55f28794170415e38 a ex:Video ;
+    ex:hasDescription """Autoencoders can be tricked by training on one set of images to reconstruct a slightly different variation of those images. Using this technique, black and white images can be artificially colorized. This tutorial explains this process of image colorization using autoencoders in Python.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1251000 ;
+    ex:hasTitle "90 - Application of Autoencoders - Image colorization"^^xsd:string ;
+    ex:publishTimestamp "2020-01-24T11:00:02+00:00"^^xsd:dateTime .
+
+ex:video_79240fad68b19c5d370a7778ce3aa23e a ex:Video ;
+    ex:hasDescription """Bag of words (BOW) model is used in natural language processing for document classification where the frequency of each word is used as a feature to train a classifier. This approach can be extended to classify images by treating each feature in the image as a word, bag of visual words (BOVW). 
+
+For BOVW approach, the features from image can be extracted using one of many feature extractors such as SIFT, HOG, SURF, and ORB. The extracted features can then be clustered into various bins using a clustering algorithm such as k-means. Finally, the features can be used to train a classifier such as Random Forest or SVM.
+
+This tutorial explains the Python approach for BOVW based image classification.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists
+
+Malaria cell data set: https://www.kaggle.com/datasets/iarunava/cell-images-for-detecting-malaria"""^^xsd:string ;
+    ex:hasDuration 2289000 ;
+    ex:hasTitle "69 - Image classification using Bag of Visual Words (BOVW)"^^xsd:string ;
+    ex:publishTimestamp "2019-11-15T11:00:06+00:00"^^xsd:dateTime .
+
+ex:video_7cd8611cea940544e2b900a2cb6ee157 a ex:Video ;
+    ex:hasDescription """This tutorial is an extension of the previous tutorial where grain size analysis was performed using a single image. In this tutorial you will learn 2 ways to apply the grain analysis process to multiple images in a directory. Please remember that there are many ways to handle multiple images but this video shows two easiest approaches, especially for beginner programmers.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1103000 ;
+    ex:hasTitle "34 - Grain size analysis in Python using watershed - multiple images"^^xsd:string ;
+    ex:publishTimestamp "2019-06-05T16:56:23+00:00"^^xsd:dateTime .
+
+ex:video_7cf790967451447c2994ab3b08c55f04 a ex:Video ;
+    ex:hasDescription "Gabor is a great kernel to generate (extract) features from images for machine learning based image segmentation. This tutorial explains the process of generating feature banks using Gabor in Python. The tutorial also explains the process of applying these filters to an image."^^xsd:string ;
+    ex:hasDuration 964000 ;
+    ex:hasTitle "61 - How to create Gabor feature banks for machine learning"^^xsd:string ;
+    ex:publishTimestamp "2019-10-18T22:47:36+00:00"^^xsd:dateTime .
+
+ex:video_7df73f33e8d83486c0c71c4a2510fd93 a ex:Video ;
+    ex:hasDescription """Scikit-image is a Python library dedicated towards image processing. This video explains a few useful functions from the scikit-image library including, resize, reshape, edge detectors and segmentation process for a microscopy based assay (wound healing or scratch assay).
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 2245000 ;
+    ex:hasTitle "20 - Introduction to image processing using scikit-image in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-13T23:51:16+00:00"^^xsd:dateTime .
+
+ex:video_802cbde54625624b08d598603146f15e a ex:Video ;
+    ex:hasDescription """Threshold based segmentation will not yield good results if the features of interest cannot be easily distinguished using the histogram of pixel values. For example, grains in a microscope image (or cells) will not be efficiently separated thus resulting in wrong insights about the sample. 
+
+Watershed assisted segmentation is ideal for these situations. The image can be thresholded first using traditional approach to identify definitely positive and definitely negative regions. Then, watershed algorithm can be used to fill the gaps. This video demonstrates the use of watershed algorithm using a microscope image showing grains and boundaries (same example as previous video in this playlist).
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 2328000 ;
+    ex:hasTitle "33 - Grain size analysis in Python using watershed"^^xsd:string ;
+    ex:publishTimestamp "2019-06-04T15:00:18+00:00"^^xsd:dateTime .
+
+ex:video_8309081ba7ad8215a749c6011a16e1d9 a ex:Video ;
+    ex:hasDescription """How do you make sure you application works on other systems or even in the cloud? Docker is an emerging piece of technology that enables easy potability of your applications. This tutorial provides a basic introduction to Docker, why you need it, what it is and how to download it (link below). 
+
+Watch the next 4 videos in this playlist to find out more about Docker and to learn about Dockerizing your Python code and running it in the cloud. 
+
+Link to download Docker Desktop: https://www.docker.com/products/docker-desktop
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 553000 ;
+    ex:hasTitle "79 - What is Docker?"^^xsd:string ;
+    ex:publishTimestamp "2019-12-13T13:00:04+00:00"^^xsd:dateTime .
+
+ex:video_8a28cd13a431b1f42825a430554f486a a ex:Video ;
+    ex:hasDescription """Histogram equalization often makes images easy to threshold and further segment. This tutorial demonstrates the use of Contrast Limited Adaptive Histogram Equalization (CLAHE) and subsequent thresholding using openCV library in Python.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1232000 ;
+    ex:hasTitle "27 - CLAHE and Thresholding using opencv in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-21T01:56:46+00:00"^^xsd:dateTime .
+
+ex:video_8aebb569122f5e0e89e603d25fad341e a ex:Video ;
+    ex:hasDescription "Loops are used to perform useful tasks over and over until a condition is met. With loops you can repeat a set of statements even on each item in a list, tuple, dictionary or numpy array. This video provides an introduction to loops in Python including, for and while loops."^^xsd:string ;
+    ex:hasDuration 1365000 ;
+    ex:hasTitle "13 - for and while Loops in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-07T14:43:48+00:00"^^xsd:dateTime .
+
+ex:video_8cee322162baa9e5f360f2b82c4ee6d1 a ex:Video ;
+    ex:hasDescription """This video explains the implementation of Random Forest in Python using data imported from a csv file. Image segmentation using feature engineering and Random Forest will be covered in the upcoming videos.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1937000 ;
+    ex:hasTitle "60 - How to use Random Forest in Python?"^^xsd:string ;
+    ex:publishTimestamp "2019-10-18T00:39:12+00:00"^^xsd:dateTime .
+
+ex:video_8eb18179af0190dc4bd3ebba606f63cd a ex:Video ;
+    ex:hasDescription """Image registration is one of the common tasks performed by microscopists working with 3D data sets. There are excellent algorithms available for registration. Homography allows image registration by using descriptors of keypoints generated by SIFT, SURF, ORB or similar keypoint descriptors. This tutorial demonstrates the process using a distorted image and corresponding reference image.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 2802000 ;
+    ex:hasTitle "30 - Image registration using homography in openCV"^^xsd:string ;
+    ex:publishTimestamp "2019-05-28T22:32:40+00:00"^^xsd:dateTime .
+
+ex:video_8ed1255b1030ecd0845d6a8da08f4cd5 a ex:Video ;
+    ex:hasDescription "Digital image processing in Python is mostly done via numpy array manipulation. This video provides a quick overview of digital images, their data types and numpy array manipulation to modify images."^^xsd:string ;
+    ex:hasDuration 1111000 ;
+    ex:hasTitle "16 - Understanding digital images for Python processing"^^xsd:string ;
+    ex:publishTimestamp "2019-05-07T22:43:43+00:00"^^xsd:dateTime .
+
+ex:video_9077c516e55be7b7d8170eadc557bf7d a ex:Video ;
+    ex:hasDescription """Scratch assay or Wound healing assay is one of the common assays in biology. It involves segmenting time series images for 'clean' vs cell-filled regions. This task can be very challenging as histogram segmentation does not yield desired results. This video tutorial explains the segmentation process using Entropy filter and Otsu thresholding in Python. It also explains the process of looping through images to analyze and plot the results.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1688000 ;
+    ex:hasTitle "21 - Scratch assay analysis with just 5 lines code in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-15T01:40:42+00:00"^^xsd:dateTime .
+
+ex:video_9151dc4f33d022a120d6780b99660add a ex:Video ;
+    ex:hasDescription """A compromise on signal to noise for speed often results in noisy microscope images. These images can be denoised to extract relevant information. There are many choices for denoising algorithms in Python but some are better than others. This video demonstrates a few denoising functions from Sciki-image and numpy libraries.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1211000 ;
+    ex:hasTitle "22 - Denoising microscope images in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-16T21:18:51+00:00"^^xsd:dateTime .
+
+ex:video_91761bc07d7c4abf58b4fbfea8b7f0aa a ex:Video ;
+    ex:hasDescription """Support Vector Machines (SVM) is one of the many 'traditional' machine algorithms used in data / image analysis. In fact, SVM and Random Forest are the two primary algorithms for traditional machine learning. This tutorial provides a quick overview of SVM.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 735000 ;
+    ex:hasTitle "68 - Quick introduction to Support Vector Machines (SVM)"^^xsd:string ;
+    ex:publishTimestamp "2019-11-13T16:39:38+00:00"^^xsd:dateTime .
+
+ex:video_92edf95e7de07e9b26d831d15ee4c2dc a ex:Video ;
+    ex:hasDescription """Autoencoders are artificial neural networks that can be trained to encode data (e.g. images) into a compressed representation and then trained to reconstruct the encoded data back to its original shape (& size). Autoencoders can be designed for various applications including, denoising, image colorization, and anomaly detection. This tutorial explains the basics of autoencoders and walks you through the process of building an autoencoder in Python to compress and reconstruct an input image.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1276000 ;
+    ex:hasTitle "85b - An introduction to autoencoders - in Python"^^xsd:string ;
+    ex:publishTimestamp "2020-01-13T12:00:02+00:00"^^xsd:dateTime .
+
+ex:video_930062e792833180a3cdc96e058d51a4 a ex:Video ;
+    ex:hasDescription "In this video you'll learn about using if and else statements in Python. These are very common statements in many languages."^^xsd:string ;
+    ex:hasDuration 716000 ;
+    ex:hasTitle "09 - if else elif statements in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-07T00:01:55+00:00"^^xsd:dateTime .
+
+ex:video_975c3b58fcfc27ac1b5ea66956000305 a ex:Video ;
+    ex:hasDescription "Images are multidimensional lists or numpy arrays. This video summarizes information from the previous tutorials on lists and numpy arrays."^^xsd:string ;
+    ex:hasDuration 1007000 ;
+    ex:hasTitle "12 - Python Recap of lists and numpy arrays"^^xsd:string ;
+    ex:publishTimestamp "2019-05-07T14:36:39+00:00"^^xsd:dateTime .
+
+ex:video_988374135aeae52d91d437aff43da91f a ex:Video ;
+    ex:hasDescription """The accuracy of deep learning depends on many factors including the amount of training data and training time (# of epochs). Unfortunately, for many microscopy (and other) applications we do not have the luxury of large amount of labeled training data. Certain tricks can be applied to augment training data but it still isn't enough. Transfer learning can help partially address this situation. Transfer learning allows for adapting networks and models trained for certain specific applications to other applications. For example, feature extraction portion of a network that's designed to discriminate cats and dogs can be used towards discriminating healthy vs malarial cells. 
+
+This tutorial explains the process of using transfer learning to design an autoencoder for image colorization.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1574000 ;
+    ex:hasTitle "92 - Autoencoders using transfer learning - Image colorization"^^xsd:string ;
+    ex:publishTimestamp "2020-01-29T11:00:11+00:00"^^xsd:dateTime .
+
+ex:video_9b37537f088c9b7761aa5e2d9ed3f94c a ex:Video ;
+    ex:hasDescription """Scipy is a python library that is part of numpy stack. It contains modules for linear algebra, FFT, signal processing and image processing. Scipy is not specifically designed for image processing but it has a few useful tools. This video covers the basic image processing functionality of scipy library in Python.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1634000 ;
+    ex:hasTitle "19 - image processing using scipy in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-09T23:16:23+00:00"^^xsd:dateTime .
+
+ex:video_9e4b4b85b6a1b6604c8962a2681356b1 a ex:Video ;
+    ex:hasDescription """This short video tutorial explains the meaning of trainable parameters using a simple example calculation. In summary, trainable parameters are the weights and biases that get updated during the training process.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 410000 ;
+    ex:hasTitle "75 - Image Segmentation using U-Net - Part 3 (What are trainable parameters?)"^^xsd:string ;
+    ex:publishTimestamp "2019-12-06T11:00:18+00:00"^^xsd:dateTime .
+
+ex:video_9f3d74498efb5082f2db502a7133f676 a ex:Video ;
+    ex:hasDescription """It all starts with Dockerfile, a text file with a few lines of instructions. This tutorial explains the terms Dockerfile, Docker Image, Docker Container, and Docker repository. It also explains the connection between these terms and puts things in perspective for better understanding. 
+
+Links mentioned in the video:
+Docker desktop download: https://www.docker.com/products/docker-desktop
+Docker hub: https://hub.docker.com/
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 356000 ;
+    ex:hasTitle "80 - What is Dockerfile, Docker Image, and Docker Container"^^xsd:string ;
+    ex:publishTimestamp "2019-12-16T13:00:17+00:00"^^xsd:dateTime .
+
+ex:video_a0ef782ae79cfabd86c5c930fd4b185e a ex:Video ;
+    ex:hasDescription """Dockerizing makes your code portable enabling you to deploy it as an application in the cloud. While there are many cloud services (AWS, Azure, etc.) that can run Dockers none of them are designed for microscopy or image processing. In fact, none of them make it easy for you to connect your application with other existing applications shared by your peers. 
+
+Apeer.com makes it easy for you to deploy your application in the cloud and customize end-to-end workflow by connecting various applications (modules). This tutorial explains the process of creating an application (module) from scratch using your Python code. No advanced coding knowledge is necessary but it helps to have some basic understanding of Python and Windows command prompt. 
+
+If you do not have any coding knowledge then do not create a module but rather use existing modules on APEER. 
+
+It is free to use for personal or non-profit purposes so please go ahead and check it out: www.apeer.com.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 2536000 ;
+    ex:hasTitle "84 - How to build a Docker (module) with your code and run it on APEER?"^^xsd:string ;
+    ex:publishTimestamp "2019-12-20T18:21:01+00:00"^^xsd:dateTime .
+
+ex:video_a0f9d074287b7a7010e60fe368e24fe8 a ex:Video ;
+    ex:hasDescription """This is part 5 of the 5 part series of videos on image segmentation using traditional machine learning. 
+
+This video explains the process of segmenting multiple images by loading a trained model.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists
+
+Dataset for semantic segmentation can be downloaded from here: https://drive.google.com/file/d/1HWtBaSa-LTyAMgf2uaz1T9o1sTWDBajU/view"""^^xsd:string ;
+    ex:hasDuration 1061000 ;
+    ex:hasTitle "67 - Image Segmentation using traditional machine learning - Part5 Segmenting Images"^^xsd:string ;
+    ex:publishTimestamp "2019-10-23T12:08:06+00:00"^^xsd:dateTime .
+
+ex:video_a442a00bd5248b4975d22e3725bbed8d a ex:Video ;
+    ex:hasDescription """Seaborn is a complimentary plotting library to Matplotlib for statistical data visualization. It enhances the visualization capabilities and makes working with Pandas DataFrames easy. This tutorial covers the basics of Seaborn library and goes through a few example plots.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1743000 ;
+    ex:hasTitle "42 - Introduction to Seaborn Plotting in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-07-01T16:23:00+00:00"^^xsd:dateTime .
+
+ex:video_a4ca211d55c3275a51fd941c2c15a8db a ex:Video ;
+    ex:hasDescription "Images are nothing but a list of numbers. Therefore, it is important to understand various types of lists in Python. This video introduces lists, tuples, dictionaries, and numpy arrays."^^xsd:string ;
+    ex:hasDuration 1284000 ;
+    ex:hasTitle "10 - lists tuples and dictionaries"^^xsd:string ;
+    ex:publishTimestamp "2019-05-07T00:24:18+00:00"^^xsd:dateTime .
+
+ex:video_a4ecf3de0da01b0981e294bc93951f38 a ex:Video ;
+    ex:hasDescription """Noise is an unfortunate result of data acquisition and it comes in many forms and from many sources. For scientific images (e.g. microscope, MRI, and EBSD),Gaussian noise arises from electronic components including detectors and sensors. In addition, salt & pepper noise may also show up from analog to digital conversion errors. Therefore, image denoising is one of the primary preprocessing operations that a researcher performs before proceeding with extracting information out of these images.
+
+This tutorial explains the basics of bilateral filter and its use in Python.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 724000 ;
+    ex:hasTitle "98 - What is bilateral denoising filter?"^^xsd:string ;
+    ex:publishTimestamp "2020-02-26T10:00:15+00:00"^^xsd:dateTime .
+
+ex:video_a88ab9525d23872b65d8e4bbdd2c3a38 a ex:Video ;
+    ex:hasDescription """Image (data) analysis may require you to save results into a csv file. Or if you would like to perform data analysis in Python you may need to read/import csv files. This tutorial explains a few ways to read and write csv files into and out of Python.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1097000 ;
+    ex:hasTitle "31 - A few ways to read and write csv files in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-30T17:57:49+00:00"^^xsd:dateTime .
+
+ex:video_ac19b8cd9d70b717d68b010867691ef2 a ex:Video ;
+    ex:hasDescription """Gaussian mixture model (GMM) is a type of clustering algorithm that falls under the umbrella of unsupervised machine learning techniques. As the name indicates, GMM models each cluster to a Gaussian distribution with specific mean and variance. It follows the expectation maximization algorithm principles to find the required parameters to model different Gaussians. 
+
+This tutorial explains the basics of GMM and also goes through the process of writing few lines of code to segment a microscope image.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1768000 ;
+    ex:hasTitle "52 - What is GMM and how to use it for Image segmentation?"^^xsd:string ;
+    ex:publishTimestamp "2019-09-30T21:40:43+00:00"^^xsd:dateTime .
+
+ex:video_ac3163247f0650d78d43ead726c11e86 a ex:Video ;
+    ex:hasDescription """Autoencoders are artificial neural networks that can be trained to encode data (e.g. images) into a compressed representation and then trained to reconstruct the encoded data back to its original shape (& size). 
+
+Autoencoders can be designed for various applications including, denoising, image colorization, and anomaly detection. This tutorial provides and explanation of autoencoders and their uses.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 835000 ;
+    ex:hasTitle "85a - What are Autoencoders and what are they used for?"^^xsd:string ;
+    ex:publishTimestamp "2020-01-13T21:39:13+00:00"^^xsd:dateTime .
+
+ex:video_ae9e4da5fa06a78199ffb2f2656a8e07 a ex:Video ;
+    ex:hasDescription """Autoencoders can be used for anomaly detection by setting limits on the reconstruction error. All 'good' data points fall within the acceptable error and any outliers are considered anomalies. This approach can be used for images or other forms of data. This video tutorial explains the process using a synthetic dataset stored in a csv file.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1115000 ;
+    ex:hasTitle "88 - Applications of Autoencoders - Anomaly Detection"^^xsd:string ;
+    ex:publishTimestamp "2020-01-20T11:00:09+00:00"^^xsd:dateTime .
+
+ex:video_b1ca8e105a53ecd2a18efe068f76e345 a ex:Video ;
+    ex:hasDescription """When you build a model using machine learning or other means it is important to validate it with a test data set. It is important to test the model on data that the algorithm did not use for training purposes. It is also important for the test data set to follow similar probability distribution as the training data set. The easiest way to achieve this is by splitting the data into training and testing data sets. This video tutorial explains this process in Python using Scikit-learn library.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 828000 ;
+    ex:hasTitle "46 - Splitting data into training and testing sets for machine learning"^^xsd:string ;
+    ex:publishTimestamp "2019-09-20T23:23:38+00:00"^^xsd:dateTime .
+
+ex:video_b46c6f0217dc74661124959c1a478f5d a ex:Video ;
+    ex:hasDescription """Noise is an unfortunate result of data acquisition and it comes in many forms and from many sources. For scientific images (e.g. microscope, MRI, and EBSD),Gaussian noise arises from electronic components including detectors and sensors. In addition, salt & pepper noise may also show up from analog to digital conversion errors. Therefore, image denoising is one of the primary preprocessing operations that a researcher performs before proceeding with extracting information out of these images.
+
+This tutorial explains Median filter, it's implementation in Python and also demonstrates how it is effective at cleaning up salt and pepper noise.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 589000 ;
+    ex:hasTitle "97 - What is median denoising filter?"^^xsd:string ;
+    ex:publishTimestamp "2020-02-24T10:00:11+00:00"^^xsd:dateTime .
+
+ex:video_b6b55b2cabe6b2816d0220fb163be47e a ex:Video ;
+    ex:hasDescription """Microscope images are acquired to extract information about a sample. In order to properly quantify the information the images often need to be segmented for various features of interest. This tutorial explains the process of image segmentation in Python using histogram based thresholding. In other words, this video tutorial explains the process of defining grey level ranges for each feature of interest to perform segmentation. The tutorial also covers basic image processing operations in order to clean up the segmented regions.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1452000 ;
+    ex:hasTitle "23 - Histogram based image segmentation in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-17T16:29:43+00:00"^^xsd:dateTime .
+
+ex:video_bda8e3b4a7baa85a7b9a083e60dcd51e a ex:Video ;
+    ex:hasDescription """This is part 2 of the 5 part series of videos on image segmentation using traditional machine learning. This video explains the process of training a Random Forest classifier using the feature vectors generated from the training image(s).
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists
+
+Dataset for semantic segmentation can be downloaded from here: https://drive.google.com/file/d/1HWtBaSa-LTyAMgf2uaz1T9o1sTWDBajU/view"""^^xsd:string ;
+    ex:hasDuration 1075000 ;
+    ex:hasTitle "64 - Image Segmentation using traditional machine learning - Part2 Training RF"^^xsd:string ;
+    ex:publishTimestamp "2019-10-23T11:49:17+00:00"^^xsd:dateTime .
+
+ex:video_c938a8cc73cdd60b5f146e8504fa9237 a ex:Video ;
+    ex:hasDescription """Data analysis is an essential step after image processing. While Excel provides an easy interface for data analysis and plotting it does come with a lot of limitations, especially when it comes to handling big data. Pandas library in Python provides great tools for data manipulation and analysis. This tutorial provides an introduction to Pandas and covers the topics of data loading (using a csv file) and basic handling of data.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1379000 ;
+    ex:hasTitle "36 - Introduction to Pandas - Data reading and handling"^^xsd:string ;
+    ex:publishTimestamp "2019-06-25T22:29:04+00:00"^^xsd:dateTime .
+
+ex:video_cdd482855d7cda9a11717312770d8346 a ex:Video ;
+    ex:hasDescription """This is a follow up to the previous video where I explained the theory behind Linear Regression. In this video, I go through the process of using Sci-kit learn in Python to perform Linear Regression on data imported from a csv file.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1520000 ;
+    ex:hasTitle "45 - Linear regression using Sci-Kit Learn in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-09-17T18:18:51+00:00"^^xsd:dateTime .
+
+ex:video_ce989c8cba15508ba4030a80d98cbad8 a ex:Video ;
+    ex:hasDescription """Training machine learning models using deep learning can take hours to days depending on the data set size. Therefore, GPU acceleration is a must to cut down training time from days to hours and from hours to minutes. Just because your workstation contains a graphics card doesn't mean it is ready for GPU computation. This tutorial explains an easy way to get your GPU ready for Tensorflow (& Keras) based deep learning. 
+
+To find out GPU compute compatibility of your graphics card: https://developer.nvidia.com/cuda-gpus
+
+ Enter this command in your Anaconda prompt window to install tensorflow for GPU: conda create --name tf_gpu tensorflow-gpu
+This creates a new environment for your Anaconda that lets you use GPU for deep learning."""^^xsd:string ;
+    ex:hasDuration 732000 ;
+    ex:hasTitle "72 - Getting Windows10 system ready for GPU accelerated deep learning"^^xsd:string ;
+    ex:publishTimestamp "2019-11-22T11:00:02+00:00"^^xsd:dateTime .
+
+ex:video_d58a0283f9332d685930b949842d28ec a ex:Video ;
+    ex:hasDescription """There are many ways to reading images in Python. This video explains image reading using popular libraries in Python. It also explains a couple of ways to read non-standard images including Carl Zeiss' CZI and Bioformats' OME-TIFF images.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 3298000 ;
+    ex:hasTitle "17 - Reading images in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-08T20:20:32+00:00"^^xsd:dateTime .
+
+ex:video_d65f31e73a717283b60005485611208a a ex:Video ;
+    ex:hasDescription """Understanding grains in metal alloys is important for quality control and research. Optical and electron microscopes are used to image well-polished alloy surfaces to capture grain structure. Automating the process of grain analysis not only speeds up QC/research but also yields consistent & repeatable results. 
+
+This video tutorial explains the image processing tasks required to generate grain analysis summary and to capture it in a csv file.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 2469000 ;
+    ex:hasTitle "32 - Grain size analysis in Python using a microscope image"^^xsd:string ;
+    ex:publishTimestamp "2019-05-31T20:33:46+00:00"^^xsd:dateTime .
+
+ex:video_d9c5ef38bf09b6760b918a834980b6b9 a ex:Video ;
+    ex:hasDescription "As a coder you need to understand the basics of command prompt. You need not be an expert but you should be able to change folders or run a python file from command line. This video provides a short explanation of command prompt."^^xsd:string ;
+    ex:hasDuration 579000 ;
+    ex:hasTitle "03 - What is command prompt?"^^xsd:string ;
+    ex:publishTimestamp "2019-05-06T23:02:25+00:00"^^xsd:dateTime .
+
+ex:video_e03e5c68d4257a0a094ec3c42c070dcc a ex:Video ;
+    ex:hasDescription "It is very important to understand what a digital image means before you can learn about processing these images. This video provides a short introduction to digital images. Spoiler alert - they are numpy arrays!"^^xsd:string ;
+    ex:hasDuration 644000 ;
+    ex:hasTitle "04 - What is a digital image?"^^xsd:string ;
+    ex:publishTimestamp "2019-05-06T23:07:35+00:00"^^xsd:dateTime .
+
+ex:video_e07a042814aef360c4134a6209a2764f a ex:Video ;
+    ex:hasDescription """What fun is creating a Docker if you cannot deploy it as an application in the cloud? While there are many cloud services (e.g. AWS, Azure) that offer infrastructure to run Dockers they all need a bit of expertise which only an advanced software engineer can handle. This tutorial provides a brief introduction to APEER, cloud based microscopy image processing platform that lets you deploy your Docker for private or public use. Of course, it also lets you connect your Docker with others' for customized workflow building. 
+
+Relevant links: www.apeer.com
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 904000 ;
+    ex:hasTitle "83 - Running your Docker in the cloud"^^xsd:string ;
+    ex:publishTimestamp "2019-12-19T18:42:54+00:00"^^xsd:dateTime .
+
+ex:video_e162f9e6b122b901a7285b9558eaa3ce a ex:Video ;
+    ex:hasDescription """DUE TO POOR AUDIO QUALITY I UPLOADED THE VIDEO AGAIN. 
+Find the updated video here: https://youtu.be/5V6Dg1-PuqA
+
+Many people seem to think that deep learning is going to magically solve their image processing other data analysis challenges. This is not true, especially if you do not have the right labeled data. For example, you cannot create a usable deep learning model for image denoising unless you have 100s (1000s?) of noisy and corresponding clean images. You may get better results by using traditional filters such as non-local means or anisotropic diffusion or plain old gaussian filters. This video elaborates this topic using a few image processing examples."""^^xsd:string ;
+    ex:hasDuration 1259000 ;
+    ex:hasTitle "93 - Do not waste your time with deep learning"^^xsd:string ;
+    ex:publishTimestamp "2020-01-31T11:00:17+00:00"^^xsd:dateTime .
+
+ex:video_e44f931f452a1e38a9ebf82d07d67e35 a ex:Video ;
+    ex:hasDescription "SVM and Random Forest are the two primary 'traditional' machine learning algorithms used for data / image analysis. Therefore, it only makes sense to compare both approaches for the task of image segmentation. Random Forest based image segmentation has been covered in a previous tutorial. This tutorial goes through the process of switching the classifier from Random Forest to SVM in Python and then comparing results between both classifiers.  Spoiler alert - Random Forest is much faster and more accurate than SVM for image segmentation purposes."^^xsd:string ;
+    ex:hasDuration 901000 ;
+    ex:hasTitle "68b - SVM vs. Random Forest for image segmentation"^^xsd:string ;
+    ex:publishTimestamp "2019-11-13T16:55:32+00:00"^^xsd:dateTime .
+
+ex:video_e87b4d4340f054d33d5ffc09f5185226 a ex:Video ;
+    ex:hasDescription """This is the final episode of the 6 part video series on U-Net based image segmentation. In this video we'll execute the Python code to train the model and segment a few random images. We'll also have a look at Tensorboard to visualize epoch accuracy and loss as a function of number of epochs.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1273000 ;
+    ex:hasTitle "78 - Image Segmentation using U-Net - Part 6 (Running the code and understanding results)"^^xsd:string ;
+    ex:publishTimestamp "2019-12-12T13:00:04+00:00"^^xsd:dateTime .
+
+ex:video_ee177ebcca768bc470fd0d9b19ea9e90 a ex:Video ;
+    ex:hasDescription """Image processing filters can operate in spatial domain or frequency domain. High pass filter is an example filter that operates in the frequency domain. Fourier transform converts an image (or any signal) from spatial (or time) domain to frequency domain. 
+
+This tutorial explains the use of Fourier transform filtering for image processing by creating a mask and blocking certain frequency signals.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 910000 ;
+    ex:hasTitle "106 - Image filters using discrete Fourier transform (DFT)"^^xsd:string ;
+    ex:publishTimestamp "2020-03-20T07:00:12+00:00"^^xsd:dateTime .
+
+ex:video_ee721619729596e63a59f122f6ed5f65 a ex:Video ;
+    ex:hasDescription """Cleaning up noise without losing information is important for microscope images (micrographs). This tutorial explains a few ways to perform denoising in openCV. It also explains Canny edge detection, also part of opencv.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1259000 ;
+    ex:hasTitle "26 - Denoising and edge detection using opencv in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-05-20T22:12:47+00:00"^^xsd:dateTime .
+
+ex:video_ef18f4aeae80b987cc4fee197c058be3 a ex:Video ;
+    ex:hasDescription """Denoising or noise reduction in images is one of the many applications of autoencoders. This tutorial explains the process of building a denoising autoencoder in Python and testing it on your own images.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1188000 ;
+    ex:hasTitle "87 - Applications of Autoencoders - Denoising using custom images"^^xsd:string ;
+    ex:publishTimestamp "2020-01-17T11:00:11+00:00"^^xsd:dateTime .
+
+ex:video_f7b20840b2f0508c44d955174c2b7723 a ex:Video ;
+    ex:hasDescription "Data comes in many forms and encountering missing data is inevitable. Pandas is very flexible when it comes to handling missing data. This tutorial explains ways to check for missing data (a.k.a Null values or NaN) and also demonstrates a couple of ways to handle missing data (delete rows/columns or fill with a meaningful value)."^^xsd:string ;
+    ex:hasDuration 906000 ;
+    ex:hasTitle "40 - Introduction to Pandas - Dealing with missing (null) data"^^xsd:string ;
+    ex:publishTimestamp "2019-06-26T22:44:12+00:00"^^xsd:dateTime .
+
+ex:video_fab8f97ceab7dcfd1fe215806f6887a0 a ex:Video ;
+    ex:hasDescription """This tutorial explains the few lines to code logistic regression in Python using scikit-learn library.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 2316000 ;
+    ex:hasTitle "49 - Logistic Regression using scikit-learn in Python"^^xsd:string ;
+    ex:publishTimestamp "2019-09-24T21:23:04+00:00"^^xsd:dateTime .
+
+ex:video_fadeb49fc8519d6a421d900ae7c67dd9 a ex:Video ;
+    ex:hasDescription "Despite its name, Logistic regression is primarily used for classification type of problems. In other words, it is a statistical method in which there are one or more independent variables that determine an outcome.  Binary logistic regression examples include, sick vs healthy cell, defective vs good part or small vs large particle. This tutorial explains the basics of logistic regression."^^xsd:string ;
+    ex:hasDuration 827000 ;
+    ex:hasTitle "48 - What is logistic regression?"^^xsd:string ;
+    ex:publishTimestamp "2019-09-24T21:02:25+00:00"^^xsd:dateTime .
+
+ex:video_fc350ef3b856bbe455e34fa34b7d96a5 a ex:Video ;
+    ex:hasDescription """Many deep learning architectures have been proposed to solve various image processing challenges. SOme of the well known architectures include LeNet, ALexNet, VGG, and Inception. U-net is a relatively new architecture proposed by Ronneberger et al. for semantic image segmentation. This video explains the U-Net architecture; a good understanding is essential before coding. 
+
+Link to the original U-Net paper: https://arxiv.org/abs/1505.04597
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1093000 ;
+    ex:hasTitle "73 - Image Segmentation using U-Net - Part1 (What is U-net?)"^^xsd:string ;
+    ex:publishTimestamp "2019-12-03T11:00:01+00:00"^^xsd:dateTime .
+
+ex:video_fd7dfef6bf96c937cfb991323b5c8b93 a ex:Video ;
+    ex:hasDescription "k-means is one of the best unsupervised machine learning algorithms. Do you know that it can be used to segment images? This tutorial explains the use of k-means to automatically segment microscope images."^^xsd:string ;
+    ex:hasDuration 1097000 ;
+    ex:hasTitle "51 - Image Segmentation using K-means"^^xsd:string ;
+    ex:publishTimestamp "2019-09-27T23:28:18+00:00"^^xsd:dateTime .
+
+ex:video_fe0afd50e909a24c7884dae1dc413d6d a ex:Video ;
+    ex:hasDescription """Image processing filters can operate in spatial domain or frequency domain. High pass filter is an example filter that operates in the frequency domain. Fourier transform converts an image (or any signal) from spatial (or time) domain to frequency domain. 
+
+This tutorial explains Fourier Transform by using minimal math.
+
+The code from this video is available at: https://github.com/bnsreenu/python_for_microscopists"""^^xsd:string ;
+    ex:hasDuration 1594000 ;
+    ex:hasTitle "105 - What is Fourier Transform?"^^xsd:string ;
+    ex:publishTimestamp "2020-03-18T07:00:31+00:00"^^xsd:dateTime .
+
+<http://flow.org/graphs/first_batch#activity> a prov:Activity .
+
