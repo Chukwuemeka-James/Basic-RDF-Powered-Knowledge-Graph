@@ -1,0 +1,40 @@
+@prefix ex: <http://flow.org/research#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Classes
+
+ex:Video a rdfs:Class ;
+    rdfs:label "Video" ;
+    rdfs:comment "A video resource in the research metadata dataset." .
+
+# Properties
+
+# Duration of the video
+ex:hasDuration a rdf:Property ;
+    rdfs:domain ex:Video ;
+    rdfs:range xsd:integer ;
+    rdfs:label "has duration" ;
+    rdfs:comment "Approximate video duration in milliseconds." .
+
+# Description of the video
+ex:hasDescription a rdf:Property ;
+    rdfs:domain ex:Video ;
+    rdfs:range xsd:string ;
+    rdfs:label "has description" ;
+    rdfs:comment "Original description of the video." .
+
+# Title of the video
+ex:hasTitle a rdf:Property ;
+    rdfs:domain ex:Video ;
+    rdfs:range xsd:string ;
+    rdfs:label "has title" ;
+    rdfs:comment "Original title of the video." .
+
+# Publish timestamp
+ex:hasPublishTimestamp a rdf:Property ;
+    rdfs:domain ex:Video ;
+    rdfs:range xsd:dateTime ;
+    rdfs:label "has publish timestamp" ;
+    rdfs:comment "Video publish timestamp." .
